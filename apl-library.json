@@ -1,20 +1,20 @@
 {
-  "name": "easyprocess",
-  "package": "EasyProcess",
-  "version": "1.0.0",
-  "title": "مكتبة easyprocess — مكتبة easyprocess للغة APL للغة APL",
-  "description": "مكتبة easyprocess للغة APL. كلمات عربية للغة APL تلف حزمة easyprocess.",
-  "entry": "easyprocess_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "EasyProcess"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "easyprocess"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-easyprocess"
+ "name": "easyprocess",
+ "package": "EasyProcess",
+ "version": "1.0.0",
+ "title": "مكتبة easyprocess للغة APL",
+ "description": "مكتبة easyprocess للغة APL. كلمات عربية للغة APL تلف حزمة easyprocess.",
+ "entry": "easyprocess_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "EasyProcess"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "easyprocess"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-easyprocess"
 }
